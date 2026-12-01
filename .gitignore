@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# PyInstaller / Build
+build/
+dist/
+*.spec
+!NeonSnake.spec
+*.exe
+
+# Local runtime data & user database
+data/*.db
+data/*.db-journal
+data/*.json
+!data/.gitkeep
+
+# Testing & IDE
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+*.log
